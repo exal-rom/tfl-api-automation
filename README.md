@@ -9,7 +9,7 @@
 Senior Quality & Test Automation Engineer\
 Electronics Engineer | Quality Engineering | Test Architecture
 
-Technical Assessment â€” Senior Test Analyst\
+Technical Assessment - Senior Test Analyst\
 8 December 2026
 
 ---
@@ -85,7 +85,7 @@ The engineering approach followed five principles:
 The complete development process, including discoveries,
 corrective actions and engineering decisions, is documented in:
 
-[Engineering Journey â€” From Requirement Discovery to Release Readiness](docs/ENGINEERING_JOURNEY.md)
+[Engineering Journey - From Requirement Discovery to Release Readiness](docs/ENGINEERING_JOURNEY.md)
 
 ---
 

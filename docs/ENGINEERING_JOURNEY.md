@@ -7,7 +7,7 @@
 Senior Quality & Test Automation Engineer\
 Electronics Engineer
 
-TfL â€” Senior Test Analyst Technical Assessment\
+TfL - Senior Test Analyst Technical Assessment\
 8 December 2026
 
 ---
