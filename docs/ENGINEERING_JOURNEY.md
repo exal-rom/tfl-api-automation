@@ -804,7 +804,7 @@ successful independent CI execution.
 
 At the time of initial documentation, the workflow
 had been implemented but remote execution remained
-a pending release verification activity.
+a release verification activity that has since been completed successfully.
 
 ---
 
@@ -818,7 +818,7 @@ a pending release verification activity.
 | Dependency vulnerability assessment | Completed |
 | Repository hygiene | Completed |
 | Targeted security inspection | Completed |
-| Independent CI execution | Pending |
+| Independent CI execution | PASS - 9/9 |
 
 Remaining risks include:
 
@@ -915,3 +915,47 @@ Electronics Engineer
 *Quality Engineering | Automation Architecture | API & Integration Testing*
 
 December 2026
+
+---
+
+## Final Independent CI Verification
+
+**Verification date:** 8 December 2026
+
+**Verified implementation commit:** `97b2f98`
+
+| Quality checkpoint | Result |
+|---|---|
+| Execution environment | GitHub Actions - Ubuntu Linux |
+| Mandatory scenarios | 9/9 passed |
+| Failed scenarios | 0 |
+| Skipped scenarios | 0 |
+| Test execution duration | 8.4179 seconds |
+| Total pipeline duration | 40 seconds |
+| TRX report generation | PASS |
+| Artefact publication | PASS |
+| Artefact size | 4,269 bytes |
+
+The initial CI execution passed all nine scenarios but exposed
+deprecation warnings associated with GitHub Actions dependencies.
+
+Corrective maintenance upgraded the following actions:
+
+- actions/checkout: v4 to v6
+- actions/setup-dotnet: v4 to v5
+- actions/upload-artifact: v4 to v6
+
+The subsequent independent regression passed all nine scenarios
+without functional changes to the C# framework.
+
+The previously observed deprecation warnings were absent from
+the reviewed execution evidence.
+
+### Verification evidence
+
+- [Successful CI execution](https://github.com/exal-rom/tfl-api-automation/actions/runs/48146879878)
+- [TRX execution artefact](https://github.com/exal-rom/tfl-api-automation/actions/runs/48146879878/artifacts/16207783681)
+
+Artefact availability is subject to the configured 14-day retention period.
+
+**Technical release decision: PASS.**

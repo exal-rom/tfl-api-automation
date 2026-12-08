@@ -1,6 +1,8 @@
 ﻿
 # TfL | API Test Automation Framework
 
+[![TfL API Automation Tests](https://github.com/exal-rom/tfl-api-automation/actions/workflows/api-tests.yml/badge.svg?branch=main)](https://github.com/exal-rom/tfl-api-automation/actions/workflows/api-tests.yml)
+
 ### From Requirement Discovery to Release Readiness
 
 **Rafael Ordonez**\
@@ -52,7 +54,7 @@ system behaves in accordance with its requirements.
 | Known vulnerable dependencies reported | 0 |
 | Debug regression | PASS |
 | Release regression | PASS |
-| GitHub Actions | Configured â€” execution pending |
+| GitHub Actions | PASS - 9/9 scenarios |
 
 Local verification completed on 8 December 2026.
 
@@ -418,7 +420,7 @@ dimensions.
 | Repository hygiene | PASS |
 | Git whitespace validation | PASS |
 | Targeted staged-content security inspection | PASS |
-| Independent GitHub Actions execution | PENDING |
+| Independent GitHub Actions execution | PASS - 9/9 |
 
 Direct and transitive NuGet dependencies were assessed using:
 
